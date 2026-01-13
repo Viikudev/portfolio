@@ -47,6 +47,14 @@ export const translations = {
         ferromineraDescription:
           "Using tools like Python, SQLite y Tkinter; I built a desktop application with the capacity to migrate data from .txt files to a database, then the user can create tables with the required data retrieved from the database. Using libraries like Matplotlib and numpy, the application has the feature to create graphics according to the data that the users need. This application improved the performance of the operations room workers around a 23% when they are doing tasks related with users data.",
       },
+      freelance: {
+        freelanceRole: "Freelance Frontend Developer",
+        freelanceCompany: "Dadix.net | Part-time",
+        freelanceDate: "June 2025 - October 2025",
+        freelanceLocation: "Remote | Online",
+        freelanceDescription:
+          "Collaborated on a customizable data-grid application that let the users to design their own tables. Users can define unique structure, select specific data types for columns, and perform full CRUD operations within a responsive, intuitive interface designed for high-volume data management.",
+      },
     },
     education: {
       title: "Education",
@@ -111,6 +119,14 @@ export const translations = {
           "Puerto Ordaz, Estado Bolívar, Venezuela | Presencial",
         ferromineraDescription:
           "Usando herramientas como Python, SQLite y Tkinter; construí una aplicación de escritorio con la capacidad de migrar datos de archivos .txt a una base de datos, luego el usuario puede crear tablas con los datos requeridos recuperados de la base de datos. Usando bibliotecas como Matplotlib y numpy, la aplicación tiene la característica de crear gráficos de acuerdo con los datos que los usuarios necesitan. Esta aplicación mejoró el rendimiento de los trabajadores de la sala de operaciones alrededor de un 23% cuando están realizando tareas relacionadas con datos de usuarios.",
+      },
+      freelance: {
+        freelanceRole: "Desarrollador Web Freelance",
+        freelanceCompany: "Dadix.net | Tiempo parcial",
+        freelanceDate: "Junio 2025 - Octubre 2025",
+        freelanceLocation: "Remoto | En línea",
+        freelanceDescription:
+          "Colaboré en una aplicación de data-grid personalizable que permite a los usuarios diseñar sus propias tablas. Los usuarios pueden definir estructuras únicas, seleccionar tipos de datos específicos para cada columna y realizar operaciones CRUD completas dentro de una interfaz intuitiva y responsiva, optimizada para la gestión de grandes volúmenes de datos.",
       },
     },
     education: {

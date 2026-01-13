@@ -2,10 +2,6 @@
 
 import Image from "next/image";
 import styles from "@/app/page.module.css";
-import imgGithubUrl from "@/public/github.svg";
-import imgLinkedinUrl from "@/public/linkedin.svg";
-import imgSpain from "@/public/spain.png";
-import imgUnitedStates from "@/public/united-states.png";
 import Section from "@/components/Section";
 import ProjectCard from "@/components/ProjectCard";
 import Skill from "@/components/Skill";
@@ -96,7 +92,7 @@ export default function Home() {
             />
             <label className={styles.englishOption} htmlFor="en">
               <Image
-                src={imgUnitedStates}
+                src="/united-states.png"
                 alt="United States Flag"
                 width={25}
                 height={25}
@@ -112,7 +108,7 @@ export default function Home() {
               checked={language === "es"}
             />
             <label className={styles.spanishOption} htmlFor="es">
-              <Image src={imgSpain} alt="Spain Flag" width={25} height={25} />
+              <Image src="/spain.png" alt="Spain Flag" width={25} height={25} />
               ES
             </label>
           </div>
@@ -220,6 +216,34 @@ export default function Home() {
             >
               <ul className={styles.experienceList}>
                 <ExperienceCard
+                  experience="freelance.png"
+                  title={
+                    translations[language].experience.freelance.freelanceRole
+                  }
+                  company={
+                    translations[language].experience.freelance.freelanceCompany
+                  }
+                  duration={
+                    translations[language].experience.freelance.freelanceDate
+                  }
+                  location={
+                    translations[language].experience.freelance
+                      .freelanceLocation
+                  }
+                  description={
+                    translations[language].experience.freelance
+                      .freelanceDescription
+                  }
+                  tags={[
+                    "HTML",
+                    "CSS",
+                    "Typescript",
+                    "React",
+                    "Next.js",
+                    "Shadcn",
+                  ]}
+                />
+                <ExperienceCard
                   experience="ferrominera.jpg"
                   title={
                     translations[language].experience.ferrominera
@@ -290,6 +314,13 @@ export default function Home() {
                     action="redirect"
                     url="https://github.com/Viikudev"
                   />
+                  <Contact
+                    contact="upwork"
+                    name="Upwork"
+                    user="Victor S."
+                    action="redirect"
+                    url="https://www.upwork.com/freelancers/~0123f20a7058897cac"
+                  />
                   <div className={styles.email}>
                     <Contact
                       contact="email"
@@ -336,7 +367,7 @@ export default function Home() {
             <div className={styles.githubContainer}>
               <Image
                 className={styles.github}
-                src={imgGithubUrl}
+                src="/github.svg"
                 width={35}
                 height={35}
                 alt="Link to github"
@@ -347,10 +378,24 @@ export default function Home() {
             <div className={styles.linkedinContainer}>
               <Image
                 className={styles.linkedin}
-                src={imgLinkedinUrl}
+                src="/linkedin.svg"
                 width={35}
                 height={35}
                 alt="Link to linkedin"
+              />
+            </div>
+          </a>
+          <a
+            href="https://www.upwork.com/freelancers/~0123f20a7058897cac"
+            target="_blank"
+          >
+            <div className={styles.upworkContainer}>
+              <Image
+                className={styles.upwork}
+                src="/upwork.svg"
+                width={35}
+                height={35}
+                alt="Link to upwork"
               />
             </div>
           </a>
